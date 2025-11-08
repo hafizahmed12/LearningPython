@@ -4,4 +4,3 @@ print(x)
 #lets add another functionality in this code, count how much each number appears 
 unique, count = np.unique(x, return_counts=True)
 print(dict(zip(unique, count)))
-
